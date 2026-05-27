@@ -109,7 +109,7 @@ class Statistic:
 # @brief Основная программа демонстрации работы класса Statistic
 if __name__ == "__main__":
     import pandas as pd
-    dataset = pd.DataFrame({'A': [1, 2, 3], 'B': [4, 5, 6]})
+    dataset = pd.DataFrame({'A': [11, 21, 31], 'B': [41, 51, 61]})
     stat = Statistic('2024-06-01', dataset)
     print(stat.get_shape())
     print(stat.get_mean())
